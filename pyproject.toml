@@ -50,12 +50,12 @@ dependencies = [
     "tplx[jinja]>=0.2.0,<0.3",
     # Layered config with `!include`, and the typed-namespace base of netboot's
     # config objects; `templates` renders `{{ ... }}` in values.
-    "anycfg[templates]>=0.15.1,<0.16",
+    "anycfg[templates]>=0.15,<0.16",
 ]
 
 [project.optional-dependencies]
 # Config-file loading for the CLI (YAML with !include).
-config = ["anycfg[yaml]>=0.15.1,<0.16"]
+config = ["anycfg[yaml]>=0.15,<0.16"]
 # The optional template engines are tplx's; each extra installs that one's
 # library. A file whose engine is missing fails naming tplx's extra.
 mako = ["tplx[mako]>=0.2.0,<0.3"]
