@@ -6,6 +6,13 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Changed
+
+- Requires `anycfg` 0.15.1 up to 0.16 (was 0.14), so it installs beside packages
+  that need anycfg 0.15. anycfg 0.15 reads a `.cfg` file as TOML rather than
+  INI: a `pixie -c app.cfg` file that was INI needs a `#!ini` first line or an
+  `.ini` name.
+
 ## [0.4.1] - 2026-10-22
 
 ### Changed
