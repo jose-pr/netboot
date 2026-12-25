@@ -24,7 +24,7 @@ argument matches nothing.
 
 | Option | Purpose |
 | ------ | ------- |
-| `-c, --config PATH` | Explicit config file; overrides discovery. A `.cfg`/`.ini` suffix is read as INI (configparser), so YAML content needs a YAML suffix |
+| `-c, --config PATH` | Explicit config file; overrides discovery. A `.ini` suffix is read as INI and a `.cfg` as TOML (or the format its first line `#!name` names), so YAML content needs a YAML suffix or a `#!yaml` first line |
 | `--baseconfig DIR`  | Base config directory to search (default `./config`) |
 | `-l, --load-module M` | Import module(s) before building netboot (config/hook deps) |
 | `--cmdspath PATH` | Extra directories/packages to search for commands |
